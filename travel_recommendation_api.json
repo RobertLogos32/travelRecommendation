@@ -1,0 +1,81 @@
+{
+    "countries": [
+      {
+        "id": 1,
+        "name": "Australia",
+        "cities": [
+          {
+            "name": "Sydney, Australia",
+            "imageUrl": "https://www.sydneytravelguide.com.au/wp-content/uploads/2025/11/Sydney-Opera-House-1536x865.jpg",
+            "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge."
+          },
+          {
+            "name": "Melbourne, Australia",
+            "imageUrl": "https://tse1.mm.bing.net/th/id/OIP.H84LxX0Ms_ow5YIbrH8COgHaEK?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+            "description": "A cultural hub famous for its art, food, and diverse neighborhoods."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Japan",
+        "cities": [
+          {
+            "name": "Tokyo, Japan",
+            "imageUrl": "https://www.themanual.com/wp-content/uploads/sites/9/2017/10/tokyo-tower.jpg?p=1",
+            "description": "A bustling metropolis blending tradition and modernity, famous for its cherry blossoms and rich culture."
+          },
+          {
+            "name": "Kyoto, Japan",
+            "imageUrl": "https://cdn.generationvoyage.fr/2024/06/Temple-Kiyomizu-dera-a-Kyoto-lors-de-la-saison-des-cerisiers-en-fleurs-au-coucher-du-soleil.jpeg",
+            "description": "Known for its historic temples, gardens, and traditional tea houses."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Brazil",
+        "cities": [
+          {
+            "name": "Rio de Janeiro, Brazil",
+            "imageUrl": "https://tse1.explicit.bing.net/th/id/OIP.zIUDbVC5tyoM-KPFa7LNrQHaEo?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+            "description": "A lively city known for its stunning beaches, vibrant carnival celebrations, and iconic landmarks."
+          },
+          {
+            "name": "São Paulo, Brazil",
+            "imageUrl": "https://tse4.mm.bing.net/th/id/OIP.6kqhKBYnqpeX4nfdQuIhxAHaEK?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+            "description": "The financial hub with diverse culture, arts, and a vibrant nightlife."
+          }
+        ]
+      }
+    ],
+    "temples": [
+      {
+        "id": 1,
+        "name": "Angkor Wat, Cambodia",
+        "imageUrl": "https://th.bing.com/th/id/R.a67045225e052be938df4942e1acb3b9?rik=KAsP%2fZ0El9b3iA&riu=http%3a%2f%2fthehistoryhub.com%2fwp-content%2fuploads%2f2014%2f08%2fAngkor-Wat-Pictures.jpg&ehk=jRA1I1K2JL9k3AeS9R4I%2bwwEqINNw0kGmRjV5RIGYWU%3d&risl=&pid=ImgRaw&r=0",
+        "description": "A UNESCO World Heritage site and the largest religious monument in the world."
+      },
+      {
+        "id": 2,
+        "name": "Taj Mahal, India",
+        "imageUrl": "https://cdn.britannica.com/31/93431-050-5CC21556/Taj-Mahal-Agra-Uttar-Pradesh-India.jpg",
+        "description": "An iconic symbol of love and a masterpiece of Mughal architecture."
+      }
+    ],
+    "beaches": [
+      {
+        "id": 1,
+        "name": "Bora Bora, French Polynesia",
+        "imageUrl": "https://th.bing.com/th/id/R.719e9305edcb84cab67a961f3986059b?rik=sBLNJL%2fUTS7v%2bg&riu=http%3a%2f%2f4.bp.blogspot.com%2f-gKXuUFsDBVc%2fUEm71LJt3uI%2fAAAAAAAAEgc%2fwvflE2UnxzQ%2fs1600%2fBora-Bora-French-Polynesia-2.jpg&ehk=SwzuBDBh%2fzFQM7grMdNNUIMoapuLpFggP5icKqeieiA%3d&risl=&pid=ImgRaw&r=0",
+        "description": "An island known for its stunning turquoise waters and luxurious overwater bungalows."
+      },
+      {
+        "id": 2,
+        "name": "Copacabana Beach, Brazil",
+        "imageUrl": "https://www.thedailymeal.com/sites/default/files/2018/01/17/Copacabana%20Beach.Dreamstime.jpg",
+        "description": "A famous beach in Rio de Janeiro, Brazil, with a vibrant atmosphere and scenic views."
+      }
+    ]
+  }
+   

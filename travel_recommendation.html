@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Raccomandazioni di viaggio</title>
+        <nav class="navbar">
+            
+            <ul class="nav-links">
+            <li><a href = #home> Home</a></li>
+            <li><a href= #aboutus>About Us</a></li>
+            <li><a href= #contactus>Contact Us</a></li>
+            </ul>
+            <div class="search-box">
+            <input type="text" id= "serch" placeholder="Enter a destination or keyword">
+            <button class="search-btn" onclick="search();">Search</button>
+            <button class="clear-btn" onclick="clearbtn();">Clear</button>
+            </div>
+        </nav>
+        <link rel="stylesheet" href="travel_reccomandation.css">
+    </head>
+    <body>
+        <section>
+            <div id="dive"></div>
+        </section>
+        
+  
+
+        <section id="home">
+            <h1>Scopri il mondo, un viaggio alla volta</h1>
+            <p>Benvenuto su TravelMatch, la piattaforma che trasforma i tuoi sogni di viaggio in esperienze indimenticabili. Qui troverai consigli personalizzati, itinerari su misura e le migliori destinazioni selezionate per te. Che tu stia cercando una fuga romantica, un’avventura all’insegna della natura o un viaggio culturale, il nostro sistema di raccomandazione ti guiderà passo dopo passo. Preparati a esplorare il mondo con semplicità, ispirazione e sicurezza.</p>
+        </section>
+
+
+        <section id="aboutus">
+            <h1>about us</h1>
+            <p>TravelMatch nasce dalla passione per i viaggi e dall’idea di rendere ogni esperienza unica e personalizzata. La nostra missione è aiutarti a scoprire destinazioni straordinarie attraverso consigli mirati e itinerari su misura. Crediamo che viaggiare non sia solo spostarsi da un luogo all’altro, ma vivere emozioni, incontrare culture e creare ricordi indimenticabili. Con tecnologia avanzata e un team di esperti, trasformiamo i tuoi sogni in realtà.</p>
+            
+            <div id="ourteam"> 
+                <h2>Our Team</h2>
+                <div id="primo">
+                    <h4>Luca Rossi</h4>
+                    <p>Visionario e appassionato di viaggi</p>
+                    <p id = "ruolo">CEO</p>
+                </div>
+                <div id="secondo">
+                    <h4>Sara Bianchi</h4>
+                    <p>Esperta di itinerari personalizzati</p>
+                    <p id = "ruolo">Travel Specialist</p>
+                </div>
+                <div id="terzo">
+                    <h4>Marco Verdi</h4>
+                    <p>Creativo e innovatore</p>
+                    <p id = "ruolo">Marketing Manager</p>
+                </div>
+            </div>
+    
+        </section>
+
+
+
+
+
+        <section id="contactus">
+            <h1>contact us</h1>
+                    <form>
+                        
+                        <div class="form-group">
+                            <label for="name">Nome</label>
+                            <input type="text" id="name" name="name" placeholder="Il tuo nome" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="La tua email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Messaggio</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Scrivi il tuo messaggio..." required></textarea>
+                        </div>
+
+                        <button type="submit">Invia</button>
+                    </form>
+        </section>
+
+
+        
+
+            <script src="./travel_recommendation.js"></script>
+    </body>
+</html>
